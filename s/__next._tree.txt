@@ -4,4 +4,4 @@
 :HL["/dashboard/_next/static/css/89ec2a783ae329ce.css","style"]
 :HL["/dashboard/_next/static/css/0739d36d2ed77f9d.css","style"]
 :HL["/dashboard/_next/static/css/a521d5f5b805cf3d.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"s","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"_bEzn7HWBLufv30yxh_Ar"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"s","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"qILOrG_ndxzeIlSKV9fAz"}
